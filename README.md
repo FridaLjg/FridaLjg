@@ -1,4 +1,5 @@
-## Hi there 👋
+## Hej!
+Jag heter Frida och studerar till webbutvecklare på Mittuniversitetet.
 
 <!--
 **FridaLjg/FridaLjg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
